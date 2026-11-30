@@ -1,0 +1,72 @@
+<h1 align="center"> 🐍  Python Learning Journey</h1>
+<!-- <h3 align="center">Daily Concepts, Code Examples & Practice</h3> -->
+<h3 align="center">FDE (Forward Deployed Engineer) Training</h3>
+<p align="center">Daily Learning Index | October 2026</p>
+
+---
+
+## 📚 Daily Learning Log
+
+| Date | Topics Covered |
+|---|---|
+| 26-Oct-2026 | Python Introduction, Fundamentals, and Basic Code |
+| 27-Oct-2026 | Python Variables and Identifiers |
+| 28-Oct-2026 | Literals, Constants, and Operators in Python |
+| 29-Oct-2026 | Assignment and Bitwise Operators in Python |
+| 30-Oct-2026 | Data Types, Type Conversion, and f-Strings in Python |
+| 31-Oct-2026 | *Doubt claering session* |
+| 02-Nov-2026 | *Conditions statements (if,else,elif)* |
+| 03-Nov-2026 | *For Loop Python* |
+| 04-Nov-2026 | *While Loop Python* |
+| 05-Nov-2026 | *python Data-Structures string,list,tuuple* |
+| 06-Nov-2026 | *python Data-Structures DataStructures-mutability-immutability* |
+| 09-Nov-2026 | *python Functions-no-parameter-return* |
+| 10-Nov-2026 | *python Functions-with-parameter-return* |
+| 11-Nov-2026 | *Genai modelling with python functions SDK-LLM-Models-calling* |
+| 12-Nov-2026 | *python-lambda-functions* |
+| 13-Nov-2026 | *python Exception-handlings* |
+| 14-Nov-2026 | *Git and GitHub recap session* |
+| 16-Nov-2026 | *python environments* |
+| 17-Nov-2026 | *python modules,from,import,userdefined,inbuilt* |
+| 18-Nov-2026 | *python opps introduction and class,methods,objects and variables* |
+| 19-Nov-2026 | *python opps _varibles,instance variables,methods,encapsulation,constructor* |
+| 20-Nov-2026 | *python opps concepts like Polymorphism, Abstraction, super method and Inheritance* |
+| 23-Nov-2026 | *database introduction and  fundamentals MySQL, NoSQL* |
+| 24-Nov-2026 | *Non-relationa-mangodb, relational-MYSQLite and relational MySQL CURD operations* |
+| 25-Nov-2026 | *python flask framework indroduction and curd methods using mysql* |
+| 26-Nov-2026 | *python FastApi with mysql CURD operations ,corss,websockets,jwt and fastApi inbuilt features* |
+| 27-Nov-2026 | *llm connect to mysql and perform natural language questions to fetch the data from mysql* |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+|  | ** |
+
+
+
+---
+
+### 🎯 Learning Objective
+
+Build a strong foundation in Python programming through daily practice, hands-on coding, and practical examples relevant to FDE.
+
+**Note:** Update this table every day with the date and topics you have completed.
