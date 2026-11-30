@@ -15,10 +15,10 @@
 | 29-Oct-2026 | Assignment and Bitwise Operators in Python |
 | 30-Oct-2026 | Data Types, Type Conversion, and f-Strings in Python |
 | 31-Oct-2026 | *Doubt claering session* |
-| 02-Nov-2026 | *Conditions statements (if,else,elif)* |
+| 02-Nov-2026 |* Condition statements (if, else,elif)* |
 | 03-Nov-2026 | *For Loop Python* |
 | 04-Nov-2026 | *While Loop Python* |
-| 05-Nov-2026 | *python Data-Structures string,list,tuuple* |
+| 05-Nov-2026 | *python Data-Structures string,list, tuple* |
 | 06-Nov-2026 | *python Data-Structures DataStructures-mutability-immutability* |
 | 09-Nov-2026 | *python Functions-no-parameter-return* |
 | 10-Nov-2026 | *python Functions-with-parameter-return* |
@@ -29,12 +29,12 @@
 | 16-Nov-2026 | *python environments* |
 | 17-Nov-2026 | *python modules,from,import,userdefined,inbuilt* |
 | 18-Nov-2026 | *python opps introduction and class,methods,objects and variables* |
-| 19-Nov-2026 | *python opps _varibles,instance variables,methods,encapsulation,constructor* |
+| 19-Nov-2026 | *python opps _ variables, instance variables, methods, encapsulation, constructor* |
 | 20-Nov-2026 | *python opps concepts like Polymorphism, Abstraction, super method and Inheritance* |
 | 23-Nov-2026 | *database introduction and  fundamentals MySQL, NoSQL* |
 | 24-Nov-2026 | *Non-relationa-mangodb, relational-MYSQLite and relational MySQL CURD operations* |
 | 25-Nov-2026 | *python flask framework indroduction and curd methods using mysql* |
-| 26-Nov-2026 | *python FastApi with mysql CURD operations ,corss,websockets,jwt and fastApi inbuilt features* |
+| 26-Nov-2026 | *python FastApi with mysql CRUD operations ,corss,websockets,jwt and fastApi inbuilt features* |
 | 27-Nov-2026 | *llm connect to mysql and perform natural language questions to fetch the data from mysql* |
 |  | ** |
 |  | ** |
